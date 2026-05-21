@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "node .claude/hooks/block-dangerous.js",
+        "description": "Block force-push and destructive DB commands"
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "node .claude/hooks/auto-lint.js",
+        "description": "Auto-lint TypeScript files after every write"
+      }
+    ]
+  }
+}
